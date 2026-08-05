@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+
+# Large regenerable processed outputs (run src/kaggle_eda.py to recreate)
+data/processed/kaggle_eda/cleaned_dataset.csv
+
+# Local scratch
+*.tmp

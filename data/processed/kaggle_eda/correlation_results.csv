@@ -1,0 +1,8 @@
+variable_1,variable_2,pearson_correlation,p_value
+ai_dependency_score,concept_understanding_score,0.018076770213347408,0.10593983202101678
+ai_dependency_score,final_score,0.014077167862295573,0.20804268586804367
+ai_usage_time_minutes,concept_understanding_score,0.006914769925621839,0.5363205469332063
+ai_usage_time_minutes,final_score,-0.0016103830026884362,0.8854889244852292
+ai_generated_content_percentage,concept_understanding_score,0.02177320777865048,0.05148902271233926
+study_hours_per_day,final_score,0.015798284324459236,0.15768252032837798
+attendance_percentage,final_score,-0.005181617980359524,0.6430857830131977

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "How Does the Regular Use of Generative AI Tools Affect the Development of Critical Thinking Skills in Teenagers?"
+authors:
+  - family-names: "Kandan Radhakrishnan"
+    given-names: "Vaishnavi"
+  - family-names: "Kandan Radhakrishnan"
+    given-names: "Vishal"
+  - family-names: "Varghese"
+    given-names: "David"
+  - family-names: "Vijaykumar"
+    given-names: "Anushri"
+  - family-names: "Maini"
+    given-names: "Pooja"
+    role: "Mentor"
+date-released: 2026
+conference: "DataNova 2026"
+license: MIT
+repository-code: "https://github.com/<your-username>/genai-education-research"
+keywords:
+  - generative AI
+  - education
+  - critical thinking
+  - AI dependency
+  - machine learning
+  - random forest
+  - logistic regression

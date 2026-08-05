@@ -1,0 +1,20 @@
+RANDOM FOREST MODEL RESULTS
+
+The Random Forest classifier used 105 students for training
+and 35 students for testing.
+
+The model predicted students' categorical GPA using the following
+survey variables:
+
+reliance, quality, copy_paste, stress, retention, chat_length, false_info, time_saved, grade_improve, outdated_yes
+
+Accuracy: 0.286
+Balanced accuracy: 0.202
+
+The model results show whether patterns in self-reported AI use and
+educational experiences can help distinguish among the reported GPA
+categories.
+
+The model does not establish that AI use caused changes in GPA.
+The survey is observational and self-reported, and GPA was recorded as
+categories rather than as a numeric GPA.

@@ -1,0 +1,11 @@
+pandas
+numpy
+scipy
+matplotlib
+seaborn
+scikit-learn
+openpyxl
+kagglehub
+
+# optional, only needed to regenerate figures/burnout_model/shap_dependence_plot.png
+shap

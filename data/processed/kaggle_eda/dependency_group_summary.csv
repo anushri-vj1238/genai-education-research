@@ -1,0 +1,4 @@
+ai_dependency_category,number_of_students,average_ai_usage_minutes,average_concept_understanding,average_final_score,average_study_hours,average_attendance
+Low Dependency,2366,88.92,5.42,56.61,3.27,69.58
+Medium Dependency,3205,88.51,5.47,56.6,3.27,69.88
+High Dependency,2429,89.69,5.57,57.29,3.32,70.08

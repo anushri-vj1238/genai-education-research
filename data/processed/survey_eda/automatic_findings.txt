@@ -1,0 +1,39 @@
+DATASET-SUPPORTED FINDINGS
+
+After cleaning, the survey contained 140 unique students and
+162 student-course responses.
+
+Average AI reliance was 48.6 out of 100, with a median
+of 50.0.
+
+The average reported time saved was 57.5%, and the
+average perceived grade improvement was 32.8%.
+
+Students with greater AI reliance also reported greater time savings
+(Spearman rho = 0.59, p = 1.982e-14) and greater perceived
+grade improvement (rho = 0.55, p = 2.149e-12).
+
+The retention item was reverse-coded in the original questionnaire:
+1 meant strongly agree that information "stuck in my mind better,"
+while 5 meant strongly disagree.
+
+Reliance was associated with the retention response at
+rho = -0.43, p = 1.565e-07.
+
+Because lower retention scores indicate stronger agreement, a negative
+correlation means that students with greater AI reliance tended to
+report stronger agreement that information stuck better.
+
+AI reliance had an association of rho = -0.19,
+p = 0.0222 with the ordinal GPA category.
+
+Because GPA was recorded only as Satisfactory, Good, Very Good, or
+Excellent, this should not be described as a measured change in
+numeric GPA.
+
+These findings are correlational and self-reported. They do not
+establish that AI caused changes in GPA, retention, educational
+quality, or critical-thinking ability.
+
+The dataset does not include a direct critical-thinking test, a true
+before-versus-after measurement, or a sample restricted to teenagers.
